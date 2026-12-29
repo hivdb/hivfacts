@@ -44,7 +44,7 @@
         "8797",
         "9417"
       ],
-      "minimap2Opts": "-k 6 -w 3 --score-N 0 --secondary no"
+      "minimap2Opts": "-k 6 -w 3 --score-N 0 --secondary no --no-long-join"
     },
     {
       "fragmentName": "HIV1gag",

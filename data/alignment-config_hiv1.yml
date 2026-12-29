@@ -105,7 +105,11 @@ fragmentConfig:
     # 3. no penalty for N base is recommended in several MiniMap2 issues:
     #    https://github.com/lh3/minimap2/issues/354 and
     #    https://github.com/lh3/minimap2/issues/720
-    minimap2Opts: "-k 6 -w 3 --score-N 0 --secondary no"
+    # 4. MiniMap2 >= 2.19 re-chains sequences that have a long gap, which may
+    #    drop one end of the sequence (e.g. PR + partial RT + IN, or PR + N's +
+    #    IN). "--no-long-join" turns this off:
+    #    https://github.com/lh3/minimap2/commit/4f91558
+    minimap2Opts: "-k 6 -w 3 --score-N 0 --secondary no --no-long-join"
   - fragmentName: HIV1gag
     fromFragment: HXB2_x_ConsensusB
     geneName: HIV1gag
