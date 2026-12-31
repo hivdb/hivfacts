@@ -43,6 +43,7 @@ import edu.stanford.hivdb.sequences.SequenceValidator;
 import edu.stanford.hivdb.utilities.Json;
 import edu.stanford.hivdb.utilities.ValidationLevel;
 import edu.stanford.hivdb.utilities.ValidationResult;
+import edu.stanford.hivdb.viruses.DefaultSequenceValidator;
 
 public class HIV2DefaultSequenceValidator implements SequenceValidator<HIV2> {
 
@@ -180,6 +181,7 @@ public class HIV2DefaultSequenceValidator implements SequenceValidator<HIV2> {
 			return results;
 		}
 		results.addAll(validateReverseComplement(alignedSequence));
+		results.addAll(DefaultSequenceValidator.validateMisassembly(alignedSequence));
 		results.addAll(validateGene(alignedSequence));
 		results.addAll(validateSequenceSize(alignedSequence));
 		results.addAll(validateUnsequencedRegion(alignedSequence));
