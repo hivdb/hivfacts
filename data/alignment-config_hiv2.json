@@ -9,7 +9,8 @@
         "1",
         "3111"
       ],
-      "minimap2Opts": "-w 5 -r 2000 -O 4,60 -E 2,0 --score-N 0 --secondary no --no-long-join"
+      "minimap2Opts": "-w 5 -r 2000 -O 4,60 -E 2,0 --score-N 0 --secondary no --no-long-join",
+      "fixMisassembly": true
     },
     {
       "fragmentName": "HIV2APR",
@@ -64,7 +65,8 @@
         "1",
         "3117"
       ],
-      "minimap2Opts": "-w 5 -B 1 -r 2000 --score-N 0 --secondary no --no-long-join"
+      "minimap2Opts": "-w 5 -B 1 -r 2000 --score-N 0 --secondary no --no-long-join",
+      "fixMisassembly": true
     },
     {
       "fragmentName": "HIV2BPR",

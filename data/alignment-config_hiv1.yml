@@ -110,6 +110,9 @@ fragmentConfig:
     #    IN). "--no-long-join" turns this off:
     #    https://github.com/lh3/minimap2/commit/4f91558
     minimap2Opts: "-k 6 -w 3 --score-N 0 --secondary no --no-long-join"
+    # Repair sequences of which parts are reverse complements or in the wrong
+    # order (needs post-align >= 0.3.2)
+    fixMisassembly: true
   - fragmentName: HIV1gag
     fromFragment: HXB2_x_ConsensusB
     geneName: HIV1gag

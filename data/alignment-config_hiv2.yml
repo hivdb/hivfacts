@@ -8,6 +8,9 @@ fragmentConfig:
     # part of RT; they replace the long join.
     # Don't use "-k 6" here: it makes HIV-1 sequences align to HIV-2.
     minimap2Opts: "-w 5 -r 2000 -O 4,60 -E 2,0 --score-N 0 --secondary no --no-long-join"
+    # Repair sequences of which parts are reverse complements or in the wrong
+    # order (needs post-align >= 0.3.2)
+    fixMisassembly: true
   - fragmentName: HIV2APR
     fromFragment: ROD::M15390.1
     geneName: HIV2APR
@@ -37,6 +40,9 @@ fragmentConfig:
     postProcessors: [codon-alignment, "1", "3117"]
     # see the options of ROD::M15390.1; in addition, "-B 1" needs "--score-N 0" in MiniMap2 >= 2.29.
     minimap2Opts: "-w 5 -B 1 -r 2000 --score-N 0 --secondary no --no-long-join"
+    # Repair sequences of which parts are reverse complements or in the wrong
+    # order (needs post-align >= 0.3.2)
+    fixMisassembly: true
   - fragmentName: HIV2BPR
     fromFragment: EHO::U27200.1
     geneName: HIV2BPR
